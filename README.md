@@ -1,8 +1,8 @@
 # pipedream-polydoc
 
 The [PolyDoc](https://polydoc.tech) connector for [Pipedream](https://pipedream.com):
-convert HTML or a URL to PDF, capture screenshots, and generate EU e-invoices
-(Factur-X / ZUGFeRD). One app, four actions.
+convert HTML or a URL to PDF, including tagged PDFs, and capture screenshots. One
+app, four actions.
 
 This repo is the source of truth for the registry component. The
 `components/polydoc/` folder is laid out exactly as it sits in the

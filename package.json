@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "PolyDoc connector for Pipedream: HTML/URL to PDF, screenshots, and EU e-invoices (Factur-X / ZUGFeRD). Source of truth for the components/polydoc registry component.",
+  "description": "PolyDoc connector for Pipedream: HTML/URL to PDF, including tagged PDFs, and screenshots. Source of truth for the components/polydoc registry component.",
   "homepage": "https://polydoc.tech",
   "author": {
     "name": "PolyDoc",
